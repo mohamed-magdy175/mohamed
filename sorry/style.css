@@ -1,0 +1,21 @@
+.memo{
+    width: 400px;
+    height: 600px;
+    background-color: blueviolet;
+    border: 1px solid black;
+    border-radius: 6px;
+    margin: 50px auto;
+}
+body{
+    background-color: brown;
+}
+.memo div{
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color: red;
+}
+.icon5{
+    font-size: 50px;
+}
